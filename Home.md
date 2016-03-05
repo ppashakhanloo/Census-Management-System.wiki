@@ -66,7 +66,7 @@
 </a>
 </li>
 <li>
-<href="https://github.com/ppashakhanloo/Census-Management-System/wiki/%D8%AE%D8%B1%D9%88%D8%AC">
+<a href="https://github.com/ppashakhanloo/Census-Management-System/wiki/%D8%AE%D8%B1%D9%88%D8%AC">
 خروج
 </a>
 </li>
