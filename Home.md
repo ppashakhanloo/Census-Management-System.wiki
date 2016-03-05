@@ -8,10 +8,14 @@
 <h1 dir="rtl">
 رابط کاربری
 </h1>
+<img src="http://i66.tinypic.com/10rtjqu.png" />
 <p dir="rtl">
 توضیحات رابط کاربری
-<img src="http://pasteboard.co/22oZKv9J.png" />
+توضیحات رابط کاربری
+توضیحات رابط کاربری
+توضیحات رابط کاربری
 </p>
+
 
 
 <h1 dir="rtl">
